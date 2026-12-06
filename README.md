@@ -1,265 +1,100 @@
-# Medical Billing Revenue & Collections Analytics
+# Medical Billing Revenue & Denial Analytics Dashboard | Power BI
 
 ## Project Overview
 
-This project is an interactive Power BI dashboard designed to analyze medical billing revenue, charges, collections, denials, and client-level financial performance.
+Developed an interactive Power BI dashboard to analyze medical billing revenue, charges, payments, collections and denials. The project focuses on identifying revenue leakage, monitoring collection performance and evaluating financial trends across payers and providers.
 
-The dashboard provides a consolidated view of the medical billing revenue cycle, helping identify revenue trends, collection performance, denial patterns, and high-performing or underperforming clients.
+The dashboard integrates **200K+ charges, payments and denials** through a star-schema data model to support data-driven financial and operational decision-making.
 
-The project focuses on transforming medical billing data into actionable business insights through interactive KPIs, charts, filters, and drill-through analysis.
+## Business Objectives
 
----
-
-## Business Objective
-
-The main objective of this project is to provide management and billing teams with a centralized dashboard to monitor:
-
-- Overall billing revenue and financial performance
-- Charges generated across billing operations
-- Collection trends and collection efficiency
-- Denial volume and denial rates
-- Client-level revenue and collection performance
-- Payer-wise financial performance
-- Outstanding and uncollected amounts
-- Areas requiring operational attention
-
----
-
-## Dashboard Pages
-
-### 1. Revenue Overview
-
-Provides a high-level summary of overall medical billing revenue performance.
-
-**Key Analysis:**
-- Total Charges
-- Total Collections
-- Outstanding Amount
-- Collection Rate
-- Revenue Trends
-- Revenue by Client
-- Revenue by Payer
-
-This page acts as the main executive summary of the dashboard.
-
----
-
-### 2. Charges Analysis
-
-Analyzes billing charges across clients, payers, and other business dimensions.
-
-**Key Analysis:**
-- Total Charges
-- Monthly Charges Trend
-- Charges by Client
-- Charges by Payer
-- Charges Distribution
-- Charge Performance by Category
-
-This page helps identify major sources of billed revenue and understand charge patterns.
-
----
-
-### 3. Collection Analysis
-
-Focuses on the effectiveness of the collection process and overall cash realization.
-
-**Key Analysis:**
-- Total Collections
-- Collection Rate
-- Monthly Collection Trend
-- Collections by Client
-- Collections by Payer
-- Payer-wise Collection Performance
-- Top Clients by Collections
-
-This analysis helps identify collection patterns and clients/payers contributing the most to realized revenue.
-
----
-
-### 4. Denial Analysis
-
-Provides insights into claim denials and their financial impact on the revenue cycle.
-
-**Key Analysis:**
-- Total Denied Amount
-- Denial Count
-- Denial Rate
-- Denial Trends
-- Denial Reasons
-- Denials by Payer
-- Denials by Client
-- Revenue Impact of Denials
-
-This page helps identify major denial drivers and areas where billing processes can be improved.
-
----
-
-### 5. Client Performance
-
-Provides a client-level comparison of billing and financial performance.
-
-**Key Analysis:**
-- Revenue by Client
-- Charges by Client
-- Collections by Client
-- Denied Amount by Client
-- Collection Performance
-- Client-wise Financial Comparison
-
-This page helps management compare client performance and identify high-value and underperforming accounts.
-
----
-
-## Key Performance Indicators (KPIs)
-
-The dashboard tracks important medical billing and revenue cycle KPIs including:
-
-- Total Charges
-- Total Collections
-- Outstanding Amount
-- Collection Rate
-- Denied Amount
-- Denial Rate
-- Revenue Performance
-- Client Performance
-- Payer Performance
-
----
+- Analyze overall medical billing revenue and charge performance.
+- Monitor collection rates and payment trends.
+- Identify denial patterns and major denial reasons.
+- Track Accounts Receivable (A/R) ageing and outstanding amounts.
+- Evaluate financial performance across payers and providers.
+- Identify revenue leakage and opportunities to improve collections.
 
 ## Tools & Technologies
 
-- **Power BI Desktop**
-- **Power Query**
-- **DAX**
-- **Microsoft Excel**
-- **Data Modeling**
-- **Interactive Data Visualization**
+- **Power BI** – Dashboard development and data visualization
+- **Power Query (M)** – Data transformation and preparation
+- **DAX** – Custom measures and KPI calculations
+- **Data Modeling** – Star schema and one-to-many relationships
 
----
+## Dataset & Data Model
 
-## Data Preparation
+- Integrated 200K+ charges, payments and denials.
+- Designed a star-schema data model.
+- Used Power Query for data preparation and transformation.
+- Established one-to-many relationships between relevant tables.
 
-The data was prepared and transformed using Power Query before being loaded into the Power BI data model.
+## Key DAX Measures & KPIs
 
-Key data preparation activities included:
+Created **25+ custom DAX measures** to monitor financial performance, including:
 
-- Data cleaning
-- Removing duplicate records
-- Handling missing values
-- Data type transformation
-- Creating calculated fields
-- Standardizing categorical values
-- Preparing data for analytical reporting
+| KPI / Measure | Purpose |
+|---|---|
+| Collection Rate | Measures the percentage of charges collected |
+| Denial Rate | Tracks the proportion of denied claims |
+| A/R Ageing Buckets | Monitors outstanding receivables by ageing period |
+| Month-over-Month (MoM) Variance | Evaluates changes in financial performance |
+| Charges & Payments | Tracks billing and payment performance |
 
----
+## Dashboard Pages
 
-## Data Modeling
+The dashboard consists of five interactive pages:
 
-A structured Power BI data model was created to support efficient analysis across different billing dimensions.
+### 1. Revenue Overview
+Provides a consolidated view of medical billing revenue and key financial performance indicators.
 
-The model connects billing transactions with relevant dimensions such as:
+### 2. Charges Analysis
+Analyzes charge-related trends and provides visibility into billing performance.
 
-- Client
-- Payer
-- Provider
-- Service
-- Denial Reason
-- Date
+### 3. Collection Analysis
+Monitors collection performance and helps evaluate collection efficiency.
 
-This structure enables consistent filtering and cross-analysis throughout the dashboard.
+### 4. Denial Analysis
+Examines denial trends and denial reasons to identify potential revenue leakage.
 
----
-
-## DAX & Calculations
-
-DAX measures were created to calculate key business metrics such as:
-
-- Total Charges
-- Total Collections
-- Outstanding Amount
-- Collection Rate
-- Denied Amount
-- Denial Rate
-- Revenue Metrics
-- Client Performance Metrics
-
-These measures allow the dashboard to dynamically respond to filters and user selections.
-
----
+### 5. Client Performance
+Evaluates financial performance across clients and supports comparative analysis.
 
 ## Interactive Features
 
-The dashboard includes interactive Power BI features such as:
+- Interactive slicers for dynamic filtering and analysis.
+- Drill-through pages for detailed record-level exploration.
+- Denial-reason breakdowns to identify key denial patterns.
+- KPI monitoring through custom DAX measures.
+- Cross-page analysis of billing and collection performance.
 
-- Page navigation
-- Slicers
-- Cross-filtering
-- Interactive charts
-- KPI cards
-- Drill-through analysis
-- Client-level analysis
-- Payer-level analysis
+## Business Impact
 
-The drill-through functionality allows users to move from summary-level analysis into more detailed revenue and collection information.
+- Improved visibility into billing revenue and collection performance.
+- Helped identify denial patterns and potential revenue leakage.
+- Enabled A/R ageing analysis to monitor outstanding receivables.
+- Supported comparative performance analysis across **12+ payers and 35+ providers**.
+- Provided actionable insights to support financial monitoring and decision-making.
 
----
+## Project Files
 
-## Key Business Insights
+- **Power BI Dashboard (.pbix)** – Interactive dashboard and data model.
+- **Dataset** – Project data used for analysis.
+- **Screenshots** – Dashboard page previews.
 
-The dashboard can help stakeholders answer questions such as:
+## Dashboard Preview
 
-- How much revenue is being generated?
-- How much of the billed amount has been collected?
-- What is the current collection rate?
-- Which clients generate the highest revenue?
-- Which payers contribute the most collections?
-- What are the major reasons for claim denials?
-- Which clients have higher denial or lower collection performance?
-- How are charges and collections changing over time?
-- Where are potential revenue leakage areas?
+### Revenue Overview
+### Charges Analysis
+### Collection Analysis
+### Denial Analysis
+### Client Performance
 
----
+## Author
 
-## Business Value
+**Pankaj Rana**
 
-This dashboard can support medical billing and revenue cycle teams by providing a centralized view of financial performance.
+Data Analyst | SQL Server | Power BI | Advanced Excel
 
-It helps stakeholders:
-
-- Monitor revenue performance
-- Track collection efficiency
-- Identify denial issues
-- Compare client performance
-- Analyze payer behavior
-- Identify potential revenue leakage
-- Support data-driven decision making
-
----
-
-## Project Structure
-
-```text
-Medical-Billing-Revenue-Collections-Analytics/
-│
-├── README.md
-│
-├── Power BI/
-│   └── Medical Billing Revenue & Collections Analytics.pbix
-│
-├── Dataset/
-│   ├── Fact_Medical_Billing.xlsx
-│   ├── Dim_Client.xlsx
-│   ├── Dim_Payer.xlsx
-│   ├── Dim_Specialty.xlsx
-│   ├── Dim_Provider.xlsx
-│   ├── Dim_Service.xlsx
-│   ├── Dim_DenialReason.xlsx
-│   └── Dim_Date.xlsx
-│
-└── Screenshots/
-    ├── Revenue Overview.png
-    ├── Charges Analysis.png
-    ├── Collection Analysis.png
-    ├── Denial Analysis.png
-    └── Client Performance.png
+- [GitHub](https://github.com/ranapankaj5)
+- [LinkedIn](https://linkedin.com/in/pankaj-r-48697284)
