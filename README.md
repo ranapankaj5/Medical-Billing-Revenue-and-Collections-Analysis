@@ -82,13 +82,22 @@ Evaluates financial performance across clients and supports comparative analysis
 - **Dataset** – Project data used for analysis.
 - **Screenshots** – Dashboard page previews.
 
-## Dashboard Preview
+## 📊 Dashboard Preview
 
-### Revenue Overview
-### Charges Analysis
-### Collection Analysis
-### Denial Analysis
-### Client Performance
+### 1. Revenue Overview
+![Revenue Overview](Screenshots/Revenue%20Overview.PNG)
+
+### 2. Charges Analysis
+![Charges Analysis](Screenshots/Charges%20Analysis.PNG)
+
+### 3. Collection Analysis
+![Collection Analysis](Screenshots/Collection%20Analysis.PNG)
+
+### 4. Denial Analysis
+![Denial Analysis](Screenshots/Denial%20Analysis.PNG)
+
+### 5. Client Performance
+![Client Performance](Screenshots/Client%20Performance.PNG)
 
 ## Author
 
