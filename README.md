@@ -41,24 +41,22 @@ Created **25+ custom DAX measures** to monitor financial performance, including:
 | Month-over-Month (MoM) Variance | Evaluates changes in financial performance |
 | Charges & Payments | Tracks billing and payment performance |
 
-## Dashboard Pages
-
-The dashboard consists of five interactive pages:
+## 📊 Dashboard Preview
 
 ### 1. Revenue Overview
-Provides a consolidated view of medical billing revenue and key financial performance indicators.
+![Revenue Overview](Screenshots/Revenue%20Overview.PNG)
 
 ### 2. Charges Analysis
-Analyzes charge-related trends and provides visibility into billing performance.
+![Charges Analysis](Screenshots/Charges%20Analysis.PNG)
 
 ### 3. Collection Analysis
-Monitors collection performance and helps evaluate collection efficiency.
+![Collection Analysis](Screenshots/Collection%20Analysis.PNG)
 
 ### 4. Denial Analysis
-Examines denial trends and denial reasons to identify potential revenue leakage.
+![Denial Analysis](Screenshots/Denial%20Analysis.PNG)
 
 ### 5. Client Performance
-Evaluates financial performance across clients and supports comparative analysis.
+![Client Performance](Screenshots/Client%20Performance.PNG)
 
 ## Interactive Features
 
@@ -81,29 +79,3 @@ Evaluates financial performance across clients and supports comparative analysis
 - **Power BI Dashboard (.pbix)** – Interactive dashboard and data model.
 - **Dataset** – Project data used for analysis.
 - **Screenshots** – Dashboard page previews.
-
-## 📊 Dashboard Preview
-
-### 1. Revenue Overview
-![Revenue Overview](Screenshots/Revenue%20Overview.PNG)
-
-### 2. Charges Analysis
-![Charges Analysis](Screenshots/Charges%20Analysis.PNG)
-
-### 3. Collection Analysis
-![Collection Analysis](Screenshots/Collection%20Analysis.PNG)
-
-### 4. Denial Analysis
-![Denial Analysis](Screenshots/Denial%20Analysis.PNG)
-
-### 5. Client Performance
-![Client Performance](Screenshots/Client%20Performance.PNG)
-
-## Author
-
-**Pankaj Rana**
-
-Data Analyst | SQL Server | Power BI | Advanced Excel
-
-- [GitHub](https://github.com/ranapankaj5)
-- [LinkedIn](https://linkedin.com/in/pankaj-r-48697284)
